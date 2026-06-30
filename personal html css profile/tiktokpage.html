@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Follow Me?</title>
+</head>
+<body>
+
+    <p>Are you going to follow me?</p>
+
+    <!-- Yes Option -->
+    <input type="radio" id="yes" name="follow" value="yes" onclick="handleChoice('yes')">
+    <label for="yes">Yes</label><br><br>
+
+    <!-- No Option -->
+    <input type="radio" id="no" name="follow" value="no" onclick="handleChoice('no')">
+    <label for="no">No</label>
+
+    <script>
+        function handleChoice(answer) {
+            if (answer === 'yes') {
+                // Redirects to your TikTok page
+                window.location.href = "https://www.tiktok.com/@wizard_gumball";
+            } else if (answer === 'no') {
+                // Pops up the warning message
+                alert("I will find you.");
+            }
+        }
+    </script>
+
+</body>
+</html>
